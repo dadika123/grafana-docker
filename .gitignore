@@ -1,0 +1,11 @@
+# Local environment overrides
+.env
+
+# Local data (when using bind mounts)
+data/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
